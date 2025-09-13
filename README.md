@@ -18,7 +18,7 @@ The user can enter the name of a city, and the program will return the weather d
 
 ## Technologies Used
 
-- Python 3.x
+- Python 3.13.17
 - `requests` library
 - REST API: OpenWeatherMap
 
